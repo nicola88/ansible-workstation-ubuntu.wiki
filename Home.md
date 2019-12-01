@@ -1,3 +1,4 @@
 ## Roadmap
 
 - pCloud
+- Wekan (snap)
