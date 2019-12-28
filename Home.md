@@ -1,6 +1,7 @@
 ## Roadmap
 
 - pCloud
+- Steam
 - Wekan (snap)
 
 ### Fonts
