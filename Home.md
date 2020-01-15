@@ -31,3 +31,5 @@ sudo apt install fonts-dejavu
 ```bash
 sudo apt install fonts-noto
 ```
+
+- [JetBrains Mono](https://www.jetbrains.com/lp/mono/)
